@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIPUS - Perpustakaan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>📚 SIPUS</h2>
+        <p>Sistem Informasi Perpustakaan</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Buku</h3>
+                <h1 id="totalBuku">0</h1>
+            </div>
+            <div class="card">
+                <h3>Total Judul</h3>
+                <h1 id="totalJudul">0</h1>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Tambah Data Buku</h2>
+
+            <form id="formBuku">
+                <input type="hidden" id="editId">
+
+                <input type="text" id="judul"
+                    placeholder="Judul Buku" required>
+
+                <input type="text" id="penulis"
+                    placeholder="Nama Penulis" required>
+
+                <input type="text" id="kategori"
+                    placeholder="Kategori Buku" required>
+
+                <input type="number" id="stok"
+                    placeholder="Jumlah Stok" min="0" required>
+
+                <button type="submit" id="tombolSimpan">
+                    Tambahkan Buku
+                </button>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Daftar Buku</h2>
+
+            <input type="text" id="cari"
+                placeholder="Cari judul buku...">
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Judul</th>
+                            <th>Penulis</th>
+                            <th>Kategori</th>
+                            <th>Stok</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="daftarBuku"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 SIPUS - Aplikasi Perpustakaan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
